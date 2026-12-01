@@ -29,14 +29,16 @@ FPGA/RTL (VHDL) · Digital Design · SoC Integration · Processor Architecture �
 
 | Project | Domain | Verified Highlights |
 |---|---|---|
+| [FPGA Integer Square Root](https://github.com/mahdidou711/fpga-integer-sqrt) | FPGA · SoC · HW/SW Co-design | 16-bit restoring & 64-bit non-restoring VHDL cores · ModelSim · Cyclone II DE1 (8/8 board PASS) · Nios II custom instruction (×11.49 speed-up) |
+| [DE1-SoC Nios II Soft UART](https://github.com/mahdidou711/de1-soc-nios2-soft-uart-rts-cts) | SoC · Embedded C | Software 8N1 UART with RTS/CTS flow control on a single 2-bit Avalon PIO · Timer2 IRQ FSMs · Quartus Prime 18.1 (91.08 MHz Fmax) |
 | [DE1-SoC Nios II I2C Thermometer](https://github.com/mahdidou711/de1-soc-nios2-i2c-mcp9808) | SoC · HW/SW Co-design | Nios II/f & Avalon-MM on DE1-SoC · software I2C master for MCP9808 · 250 ms Timer2 IRQ · VHDL 7-segment display · C99 host tests |
-| [8-bit Multicycle Processor](https://github.com/mahdidou711/vhdl-8bit-multicycle-processor) | FPGA · Processor Architecture | Multicycle 8-bit VHDL CPU · 7-state control FSM · 12-op registered ALU · 1,573,888 exhaustive vectors · 8-testbench regression · DE1 port prep |
+| [8-bit Multicycle Processor](https://github.com/mahdidou711/vhdl-8bit-multicycle-processor) | FPGA · Processor Architecture | Multicycle 8-bit VHDL CPU · 7-state control FSM · 12-op registered ALU · 8 self-checking testbenches with a ModelSim runner · Terasic DE1 wrapper |
 | [CPU Architecture & Performance](https://github.com/mahdidou711/cpu-architecture-performance-analysis) | CPU · Microbenchmarking | x86-64 C benchmarks with fenced `RDTSCP` · loop order (`ijk` vs `ikj` 5.7× at N=1000), cache tiling, GCC `-O0`–`-O3`, multi-accumulator & ILP chains |
 | [MIPS64 Pipeline Optimization](https://github.com/mahdidou711/mips64-pipeline-optimization) | CPU · Pipelining | Cycle-accurate 5-stage MIPS64 hazard & forwarding study in eduMIPS64 · 17 programs (34 configs) · loop unrolling (`daxpy` −55.9% cycles), load hoisting & multi-accumulators |
 | [L1 Cache & TLB Simulator](https://github.com/mahdidou711/cache-tlb-simulator) | Memory Hierarchy · C11 | Header-based L1 data cache (45 configs, LRU, 3C miss model, optional prefetch) & LRU TLB (6 configs, 1 KiB pages) on linear algebra kernels · unit tests |
-| [Multitasking Accumulator](https://github.com/mahdidou711/multitasking-accumulator) | Embedded SW · Concurrency | C11/POSIX multithreaded pipeline on Linux (4 producers, 4-slot bounded buffer, adder, display) · mutex, C11 atomics & compare-exchange variants · PlantUML specs |
-| [Sequential Search & Multiplier](https://github.com/mahdidou711/vhdl-search-multiplier) | FPGA · RTL Verification | Sequential 16×8-bit search FSM (`searchx`) · exhaustive 65,536-vector verification of an 8×8 shift-add multiplier (collaborative RTL) · DE1 wrappers |
-| [CoVAPSy 2026](https://github.com/mahdidou711/mahdidou711-covapsy) | Autonomous Robotics | ENS Paris-Saclay 1/10-scale race car (team project; navigation & control SW) · configured 50 Hz reactive loop on Raspberry Pi 4 · RPLidar A2M12 · SRF10 sonar |
+| [Multitasking Accumulator](https://github.com/mahdidou711/multitasking-accumulator) | Embedded SW · Concurrency | C11/POSIX multithreaded pipeline on Linux (4 producers, 4-slot bounded buffer, adder, display) · mutex, C11 atomics & compare-exchange variants |
+| [Sequential Search & Multiplier](https://github.com/mahdidou711/vhdl-search-multiplier) | FPGA · RTL Verification | Sequential 16×8-bit search FSM (`searchx`) · 8×8 shift-add multiplier (collaborative RTL) · self-checking testbenches with a ModelSim runner · Terasic DE1 wrappers |
+| [CoVAPSy 2026](https://github.com/mahdidou711/covapsy-autonomous-car) | Autonomous Robotics | ENS Paris-Saclay 1/10-scale race car (team project; navigation & control SW) · configured 50 Hz reactive loop on Raspberry Pi 4 · RPLidar A2M12 · SRF10 sonar |
 
 ---
 
