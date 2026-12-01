@@ -76,7 +76,7 @@ FPGA/RTL (VHDL) · Digital Design · SoC Integration · Processor Architecture �
 ## GitHub Stats & Languages
 
 <p align="center">
-  <img src="./profile/overview.svg" alt="GitHub Overview" width="48%" />
+  <img src="./profile/overview.svg?v=2" alt="GitHub Overview" width="48%" />
   &nbsp;
-  <img src="./profile/top-langs.svg" alt="Top Languages" width="48%" />
+  <img src="./profile/top-langs.svg?v=2" alt="Top Languages" width="48%" />
 </p>
